@@ -1,0 +1,16 @@
+
+> tmp_app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+
+✓ Starting...
+✓ Ready in 1161ms
+○ Compiling / ...
+ GET / 200 in 5.8s (compile: 5.2s, render: 570ms)
+ GET /lessons/print 200 in 2.7s (compile: 2.6s, render: 51ms)
+ GET /lessons/stackframe.js 200 in 184ms (compile: 34ms, render: 150ms)
+ GET /lessons/input 200 in 62ms (compile: 29ms, render: 32ms)
+✓ Compiled in 38ms
